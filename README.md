@@ -40,6 +40,7 @@ lab_elementos_programables/
 | [Examen 01](./examen_01/) | Examen 1 | Evaluación primer parcial | 
 | [Sesión 06](./Sesion_06_PWM_Motor_DC/) | PMW y Puente H | Control de un Motor DC |
 | [Sesión 07](./Sesion_07_ADC_Signal_Conditioning/) | Acondicionamiento de Señal | Acondicionamineto de Señal + ADC |
+| [Sesión 08](./Sesion_08_DualCore_Multitarea/) | Sistema Multitarea | Sistema Multitarea |
 | [Sesión 09](./Sesion_09_UART/) | Comunicación UART | UART Command Center |
 ---
 
