@@ -42,6 +42,7 @@ lab_elementos_programables/
 | [Sesión 07](./Sesion_07_ADC_Signal_Conditioning/) | Acondicionamiento de Señal | Acondicionamineto de Señal + ADC |
 | [Sesión 08](./Sesion_08_DualCore_Multitarea/) | Sistema Multitarea | Sistema Multitarea |
 | [Sesión 09](./Sesion_09_UART/) | Comunicación UART | UART Command Center |
+| [Examen 02](./examen_02/) | Examen 2 | Evaluación segundo parcial |
 ---
 
 ## Objetivo
